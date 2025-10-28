@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/rf-report/static/css/main.e6c13ad2.css",
+    "main.js": "/rf-report/static/js/main.4534dadb.js",
+    "static/js/453.10e38c66.chunk.js": "/rf-report/static/js/453.10e38c66.chunk.js",
+    "index.html": "/rf-report/index.html",
+    "main.e6c13ad2.css.map": "/rf-report/static/css/main.e6c13ad2.css.map",
+    "main.4534dadb.js.map": "/rf-report/static/js/main.4534dadb.js.map",
+    "453.10e38c66.chunk.js.map": "/rf-report/static/js/453.10e38c66.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.4534dadb.js"
+  ]
+}
