@@ -100,7 +100,7 @@ const OverviewSection = () => (
           </li>
           <li className="flex items-start gap-2">
             <span className="text-green-400">•</span>
-            <span>Multi-output regression/classification support</span>
+            <span>Multi-output regression/and futur plan for classification support</span>
           </li>
           <li className="flex items-start gap-2">
             <span className="text-green-400">•</span>
